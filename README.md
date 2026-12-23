@@ -20,10 +20,9 @@ blue-grey of the wallpaper.
 omarchy theme install https://github.com/dealenx/omarchy-peski-dark-theme
 ```
 
-## Wallpapers
+## Wallpaper
 
-1. sand dunes at night, recoloured to graphite (3840×2160)
-2. the same dunes, original blue night (3840×2160)
+sand dunes at night, recoloured to graphite (3840×2160)
 
 ## Credits
 

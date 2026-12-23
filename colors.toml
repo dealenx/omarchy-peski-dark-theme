@@ -16,8 +16,6 @@ bright_foreground = "#f2f4f7"
 
 hyprland_active_border = "rgba(cfd4dbcc)"
 hyprland_inactive_border = "rgba(2a2e35aa)"
-active_border_color = "#cfd4db"
-active_tab_background = "#2a2e35"
 
 red = "#b6bac0"
 yellow = "#cdd1d6"
